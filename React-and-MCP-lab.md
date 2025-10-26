@@ -1,8 +1,7 @@
 <html><head></head><body>
-<p>I’ll make this handout-ready (copy-paste-friendly), including version numbers, folder layout, commands, and test workflow.</p>
 <hr>
 <h1>🧩 <strong>Hands-On Lab: MCP-Based Automated React Standards Enforcement</strong></h1>
-<h3>💡 Goal</h3>
+<h3>Goal</h3>
 <p>Students will:</p>
 <ol>
 <li>
