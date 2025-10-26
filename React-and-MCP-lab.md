@@ -1,5 +1,4 @@
-<html><head></head><body><p>Perfect ✅ — this is exactly how you’d formalize it for a <strong>hands-on classroom or developer workshop</strong>.<br>
-Below is a <strong>step-by-step setup guide (Steps 1–3)</strong> that shows you how to <strong>install everything locally</strong>, configure the <strong>MCP React Validator server</strong>, and connect it to <strong>VS Code Copilot</strong> for automated enforcement.</p>
+<html><head></head><body>
 <p>I’ll make this handout-ready (copy-paste-friendly), including version numbers, folder layout, commands, and test workflow.</p>
 <hr>
 <h1>🧩 <strong>Hands-On Lab: MCP-Based Automated React Standards Enforcement</strong></h1>
@@ -42,5 +41,4 @@ Port availability | 3000 | Ensure nothing else is running there
 </li>
 </ul>
 <hr>
-<p>Would you like me to add a <strong>Step 4</strong> section for deploying this same setup as a <strong>remote shared MCP server</strong> (so all students can connect to one central endpoint during class)?<br>
-That’s a great next step if you don’t want every student to host locally.</p></body></html>
+</body></html>
