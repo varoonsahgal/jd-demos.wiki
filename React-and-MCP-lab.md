@@ -210,7 +210,7 @@ function badcomponent() {
 export default badcomponent;
 ```
 
-Open Copilot Chat and type:
+Open Copilot Chat and type using Ask mode and Claude as the LLM:
 
 > “Validate this component using the MCP React Validator.”
 
