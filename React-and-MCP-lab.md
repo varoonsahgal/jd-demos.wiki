@@ -237,6 +237,9 @@ function Badcomponent() {
 export default Badcomponent;
 ```
 
+BTW, How does Copilot know to call the fix endpoint?  Read here for more details: https://github.com/varoonsahgal/jd-demos/wiki/How-Copilot-knows-which-endpoints-to-call
+
+
 ---
 
 ## Step 9: Experiment with Rules
